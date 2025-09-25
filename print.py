@@ -1,0 +1,6 @@
+print ("My name is Kesav")
+print (6)
+print ("My name is Kesav \n")
+print ("ice cream",3)
+print ("My name is ", end='5')
+print ('Kesav')
